@@ -10,3 +10,4 @@ Managing project files
 
 ##Next Goal
 learn how to work with branches and pull request
+i am now learning how GitHub branches work
